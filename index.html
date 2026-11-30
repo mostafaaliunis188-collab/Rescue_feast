@@ -1,0 +1,490 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>لقمة خير | Rescue Feast</title>
+    <style>
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f1f8f2;
+    text-align: center;
+    direction: rtl;
+    margin: 0;
+    padding: 50px 20px;
+    color: #333;
+}
+
+h1 {
+    color: #218838;
+    font-size: 45px;
+}
+
+h2 {
+    color: #276749;
+    margin-top: 40px;
+}
+
+p {
+    font-size: 20px;
+    line-height: 2;
+    margin: 30px auto;
+}
+
+button {
+    background-color: #218838;
+    color: white;
+    border: none;
+    padding: 15px 35px;
+    border-radius: 10px;
+    font-size: 18px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #145c2e;
+}
+section {
+    margin-top: 80px;
+    padding: 30px 15px;
+}
+
+section h2 {
+    font-size: 32px;
+    color: #218838;
+    margin-bottom: 35px;
+}
+
+section div {
+    display: inline-block;
+    background-color: white;
+    width: 260px;
+    padding: 25px;
+    margin: 12px;
+    border-radius: 18px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    vertical-align: top;
+}
+
+section div h3 {
+    color: #218838;
+    font-size: 22px;
+}
+
+section div p {
+    font-size: 17px;
+    line-height: 1.8;
+}
+
+section div:hover {
+    transform: translateY(-5px);
+    transition: 0.3s;
+}
+.donation-form {
+    background: white;
+    max-width: 550px;
+    margin: 40px auto;
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+.donation-form input,
+.donation-form select,
+.donation-form textarea {
+    width: 100%;
+    padding: 13px;
+    margin: 10px 0;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    box-sizing: border-box;
+    font-size: 16px;
+}
+
+.donation-form button {
+    width: 100%;
+    margin-top: 15px;
+}
+.charity-form {
+    background: white;
+    max-width: 550px;
+    margin: 40px auto;
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+.charity-form input,
+.charity-form textarea {
+    width: 100%;
+    padding: 13px;
+    margin: 10px 0;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    box-sizing: border-box;
+    font-size: 16px;
+}
+
+.charity-form button {
+    width: 100%;
+    margin-top: 15px;
+}
+.meals {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 25px;
+    margin: 40px auto;
+    max-width: 1100px;
+}
+
+.meal-card {
+    background: white;
+    width: 280px;
+    padding: 18px;
+    border-radius: 20px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.10);
+    transition: transform 0.3s ease;
+    text-align: center;
+}
+
+.meal-card:hover {
+    transform: translateY(-5px);
+}
+
+.meal-card h3 {
+    color: #218838;
+}
+
+.meal-card p {
+    font-size: 16px;
+}
+
+.meal-card button {
+    width: 100%;
+}
+.about-section {
+    background: white;
+    padding: 40px 25px;
+    margin: 60px auto;
+    max-width: 850px;
+    border-radius: 20px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+}
+
+.about-section h2 {
+    color: #218838;
+}
+
+.about-section p {
+    line-height: 2;
+    font-size: 18px;
+}
+
+.about-section ul {
+    text-align: right;
+    line-height: 2.5;
+    font-size: 18px;
+}
+.meal-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 12px;
+    margin-bottom: 10px;
+}
+</style>
+</head>
+
+<body>
+
+    <div style="text-align:center; margin:20px;">
+    <img src="logo.png" alt="لقمة خير" width="180">
+</div>
+<div style="text-align:center; margin:25px auto;">
+    <img src="food-rescue.png" alt="إنقاذ الطعام" width="80%" style="border-radius:20px;">
+</div>
+    <h1>لقمة خير ❤️</h1>
+
+    <h2>معاً لننقذ الطعام ونصنع الأمل</h2>
+
+    <p>
+        مشروع يهدف إلى جمع الطعام الفائض من المطاعم
+        وتوصيله إلى الجمعيات الخيرية لمساعدة المحتاجين.
+    </p>
+
+    <button onclick="document.getElementById('donate').scrollIntoView({behavior:'smooth'})">
+    ساهم معنا
+</button>
+<section id="donate">
+    <h2>كيف تعمل لقمة خير؟</h2>
+
+    <div>
+        <h3>🍽️ المطاعم</h3>
+        <p>تقدم المطاعم الطعام الفائض الصالح للتبرع.</p>
+    </div>
+
+    <div>
+        <h3>🤝 الجمعيات الخيرية</h3>
+        <p>تستلم الجمعيات الطعام وتوزعه على المحتاجين.</p>
+    </div>
+
+    <div>
+        <h3>❤️ معاً نصنع الفرق</h3>
+        <p>نساهم جميعاً في تقليل هدر الطعام ونشر الخير.</p>
+    </div>
+</section>
+<section>
+    <h2>🍽️ سجّل مطعمك وتبرع بالطعام</h2>
+
+    <form class="donation-form">
+
+        <input type="text"
+        placeholder="اسم المطعم" required>
+
+        <input type="tel"
+        placeholder="رقم الهاتف" required>
+
+        <input type="text"
+placeholder="عنوان المطعم"
+required>
+
+        <select required>
+            <option value="">اختر نوع الطعام</option>
+            <option>وجبات جاهزة</option>
+            <option>مخبوزات</option>
+            <option>خضار وفواكه</option>
+            <option>مواد غذائية</option>
+        </select>
+
+        <input type="number"
+        placeholder="الكمية المتوفرة" min="1" required>
+
+        <label>تاريخ ووقت تحضير الطعام:</label>
+<input type="datetime-local" required>
+<label>تاريخ ووقت انتهاء الصلاحية:</label>
+<input type="datetime-local" required>
+
+        <textarea
+        placeholder="تفاصيل إضافية عن الطعام"
+        rows="4"></textarea>
+
+        <button type="submit">
+            إرسال طلب التبرع ❤️
+        </button>
+
+    </form>
+</section>
+<section>
+    <h2>🤝 تسجيل جمعية خيرية</h2>
+
+    <p>
+        هل تمثل جمعية خيرية؟
+        سجّل معنا لنساعدك في الحصول على الطعام المتبرع به.
+    </p>
+
+    <form class="charity-form">
+
+        <input
+            type="text"
+            placeholder="اسم الجمعية"
+            required>
+
+        <input
+            type="text"
+            placeholder="اسم المسؤول"
+            required>
+
+        <input
+            type="tel"
+            placeholder="رقم الهاتف"
+            required>
+
+        <input
+            type="email"
+            placeholder="البريد الإلكتروني">
+
+        <textarea
+            placeholder="عنوان الجمعية ومعلومات إضافية"
+            rows="4"
+            required></textarea>
+
+        <button type="submit">
+            تسجيل الجمعية ❤️
+        </button>
+
+    </form>
+</section>
+<section>
+    <h2>🍱 الوجبات المتوفرة</h2>
+
+    <p>
+        اكتشف الطعام المتاح للتبرع من المطاعم المشاركة.
+    </p>
+
+    <div class="meals">
+
+     <div class="meal-card">
+
+   <img src="rice.png" alt="وجبات الأرز">
+    <h3>وجبات الأرز 🍚</h3>
+
+    <p>الكمية: 20 وجبة</p>
+
+    <p>المصدر: مطعم الخير</p>
+
+    <p>موعد الاستلام: يحدد لاحقاً</p>
+
+    <button onclick="alert('تم إرسال طلب الحجز بنجاح! ❤️')">
+    احجز الوجبة
+</button>
+
+</div>
+<div class="meal-card">
+
+<img src="bakery.png" alt="المخبوزات">
+    <h3>المخبوزات 🥐</h3>
+
+    <p>الكمية: 30 قطعة</p>
+
+    <p>المصدر: مخبز الأمل</p>
+
+    <p>موعد الاستلام: يحدد لاحقاً</p>
+
+    <button onclick="alert('تم إرسال طلب الحجز بنجاح! ❤️')">
+    احجز الوجبة
+</button>
+
+</div>
+
+  <div class="meal-card">
+
+    <img src="fruits.png" alt="الخضار والفواكه">
+    <h3>الخضار والفواكه 🍎</h3>
+
+    <p>الكمية: 15</p>
+
+    <p>المصدر: تبرعات المطاعم</p>
+
+    <p>موعد الاستلام: يحدد لاحقاً</p>
+
+    <button onclick="alert('تم إرسال طلب الحجز بنجاح! ❤️')">
+    احجز الوجبة
+</button>
+
+</div>
+    </div>
+</section>
+<script>
+
+// حفظ طلبات المطاعم
+function saveData(key, data) {
+    let oldData = JSON.parse(localStorage.getItem(key) || "[]");
+
+    oldData.push(data);
+
+    localStorage.setItem(key, JSON.stringify(oldData));
+}
+
+// تسجيل المطاعم والجمعيات
+document.querySelectorAll("form").forEach(function(form) {
+
+    form.addEventListener("submit", function(event) {
+
+        event.preventDefault();
+
+        let fields = form.querySelectorAll("input, select, textarea");
+
+        let data = [];
+
+        fields.forEach(function(field) {
+            data.push(field.value);
+        });
+
+        if (form.classList.contains("donation-form")) {
+
+            saveData("restaurantData", data);
+
+            alert("تم حفظ طلب المطعم بنجاح ❤️");
+
+        }
+
+        else if (form.classList.contains("charity-form")) {
+
+            saveData("charityData", data);
+
+            alert("تم حفظ بيانات الجمعية بنجاح 🤝");
+
+        }
+
+        form.reset();
+
+    });
+
+});
+// تشغيل أزرار طلب الوجبات
+document.querySelectorAll(".meal-card button").forEach(function(button) {
+
+    button.addEventListener("click", function() {
+
+        let mealName = button.parentElement.querySelector("h3").innerText;
+
+        alert("تم اختيار: " + mealName +
+        "\nشكراً لمشاركتك في لقمة خير ❤️" +
+        "\nسيتم تفعيل إرسال الطلب للجمعيات قريباً.");
+
+    });
+
+});
+</script>
+<section id="dashboard">
+    <h2>📊 لوحة إدارة لقمة خير</h2>
+
+    <div class="meal-card">
+        <h3>🍽️ طلبات المطاعم</h3>
+        <p id="restaurantCount">0</p>
+    </div>
+
+    <div class="meal-card">
+        <h3>🤝 الجمعيات المسجلة</h3>
+        <p id="charityCount">0</p>
+    </div>
+
+    <div class="meal-card">
+        <h3>❤️ طلبات الوجبات</h3>
+        <p id="orderCount">0</p>
+    </div>
+</section>
+<section class="about-section">
+
+    <h2>🌍 من نحن؟</h2>
+
+    <p>
+        لقمة خير هو مشروع إنساني يهدف إلى تقليل هدر الطعام
+        من خلال جمع الطعام الفائض الصالح للاستهلاك
+        من المطاعم وتوصيله إلى الجمعيات الخيرية
+        لمساعدة العائلات المحتاجة.
+    </p>
+
+    <h2>🎯 أهدافنا</h2>
+
+    <ul>
+        <li>تقليل هدر الطعام.</li>
+        <li>مساعدة العائلات المحتاجة.</li>
+        <li>تعزيز التعاون بين المطاعم والجمعيات.</li>
+        <li>نشر ثقافة التبرع والعطاء.</li>
+    </ul>
+
+    <h2>❤️ رسالتنا</h2>
+
+    <p>
+        نؤمن أن الطعام نعمة، وأن كل لقمة يمكن أن تصنع فرقاً
+        في حياة إنسان.
+    </p>
+
+</section>
+</body>
+
+</html>
